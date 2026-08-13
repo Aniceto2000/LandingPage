@@ -1,0 +1,173 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+a{
+    text-decoration: none;
+}
+header{
+    position: sticky;
+    top: 0;
+    display: grid;
+    grid-template-columns: repeat(5,20vw);
+    justify-items: center;
+    align-items: center;
+    height: 10vh;
+    background-color: white;
+    z-index: 99999;
+}
+.logo{
+    margin-top: 5px;
+    grid-column: 3;
+    grid-column: 3;
+    justify-items: center;
+    width: 100px;
+    
+}
+.logoMenu{
+    width: 70%;
+    justify-items: start;
+}
+.btnEntrar{
+    background-color: #1763B8;
+    text-decoration: none;
+    color: white;
+    font-family: "Inter", sans-serif;
+    padding: 17px 45px;
+    border-radius:15px;
+    font-size: 20px;
+}
+.tudo{
+    position: relative;
+    background-color: #AAD6FF;
+    height: 170vh;
+}
+.titulo{
+    display: grid;
+    grid-template-columns: 2fr 3fr 2fr;
+    grid-template-rows: 150px 1fr;
+}
+
+.pq{
+    font-family: "Inter", sans-serif;
+    grid-column: 2;
+    color: #0E2944;
+    font-size: 44px;
+    font-weight: 800;
+    justify-self: center;
+    align-self: center;
+}
+.conteudo{
+    display: grid;
+    grid-template-columns: 1fr 2fr 3.5fr 1fr;
+    margin-bottom: 150px;
+}
+.conteudo1{
+    display: grid;
+    grid-template-columns: 1fr 3fr 2.5fr 1fr;
+    margin-bottom: 150px;
+}
+.imgAgendamento{
+    grid-column: 2;
+    width: 495px;
+    height: 396px;
+    border-radius: 40px 5px 20px 40px;
+    justify-self: end;
+}
+.txtAgendamento{
+    font-family: "Inter", sans-serif;
+    font-size: 24px;
+    color: #2b4d72;
+    background-color: white;
+    border-radius: 5px 40px 40px 20px;
+    align-items: center;
+    align-content: center;
+    padding: 10px;
+}
+.imgAgendamento1{
+    grid-column: 3;
+    width: 495px;
+    height: 396px;
+    border-radius: 5px 40px 40px 20px;
+    justify-self: start;
+}
+.txtAgendamento1{
+    justify-self: end;
+    grid-row: 1;
+    grid-column: 2;
+    font-family: "Inter", sans-serif;
+    font-size: 24px;
+    color: #2b4d72;
+    background-color: white;
+    border-radius: 40px 5px 20px 40px;
+    align-items: center;
+    align-content: center;
+    padding: 10px;
+    
+}
+.txtAgendamento h4{
+    font-weight: 500;
+}
+.txtAgendamento1 h4{
+    font-weight: 500;
+}
+.txtAgendamento1 h2{
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+.butao{
+    font-family: "Inter", sans-serif;
+    position: absolute;
+    background-color: black;
+    color: white;
+    justify-self: center;
+    right: 50%;
+    transform: translate(50%,-50%);
+    border-radius: 30px;
+    padding: 20px 50px;
+    font-size: 42px;
+    text-align: center;
+}
+footer{
+    height: 30vh;
+    display: grid;
+    grid-template-columns: repeat(3, 33vw);
+    background-color: #0E2944;
+}
+footer .a img{
+    margin-top: 5%;
+    margin-left: 10%;
+}
+footer .a p{
+    font-family: "Inter", sans-serif;
+    font-size: 15px;
+    color: #9FC0E0;
+    margin-left: 10%;
+}
+footer .b{
+    font-family: "Inter", sans-serif;
+    display: grid;
+    grid-template-rows: repeat(8, 1fr);
+    justify-content: center;
+    align-content: center;
+    color: white;
+    font-size: 15px;
+}
+footer .b a{
+    color: #9FC0E0;
+    font-size: 14px;
+}
+footer .c{
+    font-family: "Inter", sans-serif;
+    display: grid;
+    grid-template-rows: repeat(8, 1fr);
+    justify-content: center;
+    align-content: center;
+    color: white;
+    font-size: 15px;
+}
+footer .c a{
+    color: #9FC0E0;
+    font-size: 14px;
+}
